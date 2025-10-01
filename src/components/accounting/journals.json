@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "journal_name": "Sales Journal",
+    "type": "Sales",
+    "code": "SJ01",
+    "description": "Records all sales transactions"
+  },
+  {
+    "id": 2,
+    "journal_name": "Purchase Journal",
+    "type": "Purchase",
+    "code": "PJ01",
+    "description": "Records all purchase transactions"
+  },
+  {
+    "id": 3,
+    "journal_name": "Bank Journal",
+    "type": "Bank",
+    "code": "BJ01",
+    "description": "Records bank deposits and withdrawals"
+  },
+  {
+    "id": 4,
+    "journal_name": "Miscellaneous Journal",
+    "type": "Miscellaneous",
+    "code": "MJ01",
+    "description": "For adjustments and uncommon entries"
+  }
+]
